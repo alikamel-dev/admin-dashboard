@@ -1,5 +1,8 @@
 # Admin Dashboard
 
+<!-- TODO: Improve alternative text. -->
+![Screenshot of Admin Dashboard](screenshot.png)
+
 A full dashboard design, created mostly using CSS Grid.
 
 This project was created as part of my journey in the [Full Stack JavaScript](https://theodinproject.com/paths/full-stack-javascript) path of [The Odin Project (TOP)](https://theodinproject.com), as a practice on [CSS Grid](https://theodinproject.com/paths/full-stack-javascript/courses/intermediate-html-and-css#grid).
